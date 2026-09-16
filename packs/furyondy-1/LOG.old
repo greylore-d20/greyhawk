@@ -1,7 +1,7 @@
-2026/09/07-15:16:15.452 1e6c Recovering log #50
-2026/09/07-15:16:15.454 1e6c Delete type=0 #50
-2026/09/07-15:16:15.454 1e6c Delete type=3 #49
-2026/09/07-15:17:03.236 1540 Level-0 table #54: started
-2026/09/07-15:17:03.236 1540 Level-0 table #54: 0 bytes OK
-2026/09/07-15:17:03.237 1540 Delete type=0 #52
-2026/09/07-15:17:03.238 1540 Manual compaction at level-0 from '!scenes!obVilOfV6LkHRERv' @ 72057594037927935 : 1 .. '!scenes!obVilOfV6LkHRERv' @ 0 : 0; will stop at (end)
+2026/09/08-15:05:06.438 2810 Recovering log #56
+2026/09/08-15:05:06.445 2810 Delete type=0 #56
+2026/09/08-15:05:06.446 2810 Delete type=3 #55
+2026/09/08-15:12:02.812 2ec0 Level-0 table #60: started
+2026/09/08-15:12:02.812 2ec0 Level-0 table #60: 0 bytes OK
+2026/09/08-15:12:02.817 2ec0 Delete type=0 #58
+2026/09/08-15:12:02.827 2ec0 Manual compaction at level-0 from '!scenes!obVilOfV6LkHRERv' @ 72057594037927935 : 1 .. '!scenes!obVilOfV6LkHRERv' @ 0 : 0; will stop at (end)
